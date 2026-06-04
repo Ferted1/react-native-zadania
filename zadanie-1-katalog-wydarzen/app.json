@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "Zadanie 1 - Katalog wydarzen",
+    "slug": "zadanie-1-katalog-wydarzen",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ]
+  }
+}
